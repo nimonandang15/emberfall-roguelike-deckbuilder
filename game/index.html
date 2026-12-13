@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberfall Deck — a roguelike deckbuilder</title>
+<meta name="description" content="Emberfall Deck: climb a branching ember map, draft 36 cards, collect 12 relics, read enemy intents and slay the Ashen Colossus.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="ember-sky" aria-hidden="true">
+  <span class="ember e1"></span>
+  <span class="ember e2"></span>
+  <span class="ember e3"></span>
+  <span class="ember e4"></span>
+  <span class="ember e5"></span>
+  <span class="ember e6"></span>
+  <span class="ember e7"></span>
+  <span class="ember e8"></span>
+  <span class="ember e9"></span>
+  <span class="ember e10"></span>
+  <span class="ember e11"></span>
+  <span class="ember e12"></span>
+</div>
+<header id="topbar">
+  <div class="brand">
+    <div class="brand-mark" aria-hidden="true">&#9670;</div>
+    <div class="brand-words">
+      <div class="brand-name">EMBERFALL DECK</div>
+      <div class="brand-sub">36 cards &middot; 12 relics &middot; branching map &middot; one colossus</div>
+    </div>
+  </div>
+  <div id="run-stats" aria-label="Run statistics"></div>
+  <nav id="top-actions" aria-label="Run actions">
+    <button type="button" class="top-btn" data-act="deck" title="View your deck (D)">Deck <span id="deck-count">10</span></button>
+    <button type="button" class="top-btn" data-act="mapview" title="View the map (M)">Map</button>
+    <button type="button" class="top-btn" data-act="sound" id="sound-btn" title="Toggle sound">Sound on</button>
+    <button type="button" class="top-btn" data-act="help" title="How to play (H)">Help</button>
+    <button type="button" class="top-btn danger" data-act="abandon" title="Abandon this run">Abandon</button>
+  </nav>
+</header>
+<main id="stage" aria-live="polite"></main>
+<div id="overlay" hidden></div>
+<div id="toast" hidden></div>
+<footer id="hintbar">
+  <span><kbd>1</kbd>&ndash;<kbd>9</kbd> play a card</span>
+  <span><kbd>E</kbd> end turn</span>
+  <span><kbd>D</kbd> deck</span>
+  <span><kbd>M</kbd> map</span>
+  <span><kbd>Esc</kbd> cancel / close</span>
+  <span class="hint-note">Click a card, then click an enemy. Intents show what foes will do next.</span>
+</footer>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
